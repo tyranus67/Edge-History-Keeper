@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Build
+build/
+dist/
+*.spec
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Edge History Keeper backup
+EdgeHistoryBackup/
+HistoryBackup/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*_temp
+History_temp_*
